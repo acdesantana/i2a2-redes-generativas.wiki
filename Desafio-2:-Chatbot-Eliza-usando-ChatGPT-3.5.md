@@ -14,7 +14,7 @@ Para começar a interagir é preciso entrar em um _channel_ privado do Telegram 
 
 
 ## Backend
-Totalmente _no-code_, a aplicação está hospedada no [Make](make.com), que tem opção de franquia gratuita e não precisa informar cartão de crédito.
+Totalmente _no-code_, a aplicação está hospedada no [Make.com](make.com), que tem opção de franquia gratuita e não precisa informar cartão de crédito.
 ![image](https://github.com/acdesantana/i2a2-redes-generativas/assets/842814/2f4e3c2c-3c12-4c6d-954e-427de8092a4b)
 
 
