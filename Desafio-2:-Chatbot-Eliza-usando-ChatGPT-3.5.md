@@ -32,7 +32,7 @@ Também é possível configurar a privacidade das mensagens na opção **Scenari
 
 
 
-### Variáveis:
+### Variáveis e Contexto:
 
 A melhor configuração está abaixo, o melhor resultado obtido nos testes! <br/><br/>
 
