@@ -6,7 +6,7 @@
 # Elizangela, mensageira da alegria e da felicidade!
 
 Elizangela é um chatbot que se comporta como o [ELIZA: a very basic Rogerian psychotherapist chatbot](https://web.njit.edu/~ronkowit/eliza.html). Dialoga em Inglês e tem suas respostas refinadas pela API do ChatGPT 3.5! <br/>
-O desenvolvimento deste trabalho baseou-se no tutorial disponível no YoutTube:  [How to connect Telegram and ChatGPT](https://youtu.be/X13CFfgMMAw?si=0GUX3nve3srGF1Wo)
+O desenvolvimento deste trabalho baseou-se no tutorial disponível no YouTube:  [How to connect Telegram and ChatGPT](https://youtu.be/X13CFfgMMAw?si=0GUX3nve3srGF1Wo)
 
 Para começar a interagir é preciso entrar em um _channel_ privado do Telegram e iniciar a conversa.
 
