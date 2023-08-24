@@ -53,6 +53,6 @@ O Framer oferece um url gratuita após a publicação do projeto e é possível 
 
 
 <br/><br/>
-Se necessário o site também pode ser removido da web, ou feito update caso alguma atualização seja necessária. <br/>
+Se necessário o site também pode ser retirado do ar, ou feito update caso alguma atualização seja necessária. <br/>
 ![image](https://github.com/acdesantana/i2a2-redes-generativas/assets/842814/08b06f09-4e0d-43f7-8c09-3e01b7b9ffa1)
 
