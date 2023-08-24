@@ -51,3 +51,9 @@ O Framer oferece um url gratuita após a publicação do projeto e é possível 
 ### Validação do Campo de Reset de Senha
 ![image](https://github.com/acdesantana/i2a2-redes-generativas/assets/842814/929b1e39-d581-4179-b0b0-6752ad3f6f87)
 
+
+
+Se necessário o site também pode ser removido da web, ou feito update caso alguma atualização seja necessária. <br/>
+![image](https://github.com/acdesantana/i2a2-redes-generativas/assets/842814/a73cd1d6-6422-4508-8cd0-40fee2775fa1)
+![image](https://github.com/acdesantana/i2a2-redes-generativas/assets/842814/62fa42f2-c87d-4e70-bc8a-0eda704e4d10)
+
