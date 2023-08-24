@@ -1,11 +1,11 @@
-Escolher um dos temas:
+Diante as opções disponíveis:
 
 * Tema 1 – Criar um site com 3 páginas. <br/>
 * Tema 2 – Criar uma nova versão da história “Chapeuzinho Vermelho”. <br/>
 * Tema 3 – Criar uma nova versão da fábula “A Raposa e as Uvas”. <br/>
 
 
-O tema 1 pareceu mais interessante nesse momento já que está mais próximo da minha realidade profissional e não dependeria exclusivamente da minha interação com o ChatGPT, o que ainda requer desenvolvimento.
+o tema 1 pareceu mais interessante nesse momento já que está mais próximo da minha realidade profissional e não dependeria exclusivamente da minha interação com o ChatGPT, o que ainda requer desenvolvimento.
 
 ![image](https://github.com/acdesantana/i2a2-redes-generativas/assets/842814/c0ed8ffe-ef4e-4f3a-9b97-388fed8e1961)
 
@@ -33,7 +33,7 @@ Uma dificuldade encontrada foi o fato das telas geradas pela IA terem uma camada
 ![image](https://github.com/acdesantana/i2a2-redes-generativas/assets/842814/250bf12c-3d3f-41b4-926a-2ba64a558b56)
 
 
-# Site disponível na Web
+# Site disponível na Web - Digital Art Gallery
 
 O Framer oferece um url gratuita após a publicação do projeto e é possível acessar o site e navegar por suas páginas, testar funcionalidades, etc.
 
