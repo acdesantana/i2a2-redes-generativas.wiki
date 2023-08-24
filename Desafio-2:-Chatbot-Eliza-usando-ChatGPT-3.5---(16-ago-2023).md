@@ -1,6 +1,6 @@
 
 ![elizangela_chatbot](https://github.com/acdesantana/i2a2-redes-generativas/assets/842814/d5d628b4-8343-4b04-a298-e007c5ccca12) <br/>
-(Imagem gerada pelo Criador de Imagens do Microsoft Bing e editada para adicionar texto)
+(Imagem gerada pelo [Criador de Imagens do Microsoft Bing](https://bing.com/images/create) e editada para adicionar texto)
 
 
 # Elizangela, mensageira da alegria e da felicidade!
@@ -63,4 +63,4 @@ O chatbot também conseguiu entender que o usuário estava finalizando a convers
 O resultado final no Telegram está abaixo, mostrando um diálogo conciso, lógico e humanizado apesar das frases do usuário estarem um pouco "curtas".
 
 ![Screenshot_20230816-211616](https://github.com/acdesantana/i2a2-redes-generativas/assets/842814/bc4c2023-49ee-4bd6-a0fe-d4e771867137) <br/>
-(Avatar gerado pelo Criador de Imagens do Microsoft Bing)
+(Avatar gerado pelo [Criador de Imagens do Microsoft Bing](https://bing.com/images/create))
